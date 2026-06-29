@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+       <h1>Registration </h1>
+
+        <form>
+            <table>
+            
+            <tr>
+                <td>               
+                    <fieldset>
+                        <legend><b>General Information:</b></legend>
+                        <table >
+
+                            <tr>
+                                <td><b><label for="fname">First Name </label></b></td>                                
+                                <td><input type="text" name="fname" id="fname"></td>
+                            </tr>
+                            <tr>
+                                <td><b><label for="lname">Last Name </label></b></td>
+                                <td><input type="text" name="lname" id="lname"></td>
+                            </tr>
+                            <tr>
+                                <td><b><label for="gender">Gender</label></b></td>
+                                <td><input type="radio" name="gender" value="male" id="male">
+                                    <label for="male">Male</label>
+                                    <input type="radio" name="gender" value="female" id="female">
+                                    <label for="female">Female</label>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><b><label for="fathername">Father's Name</label></b></td>
+                                <td><input type="text" name="fathername" id="fathername"></td>
+                                <td><input type="file" name="fphoto" id="fphoto"></td>
+
+                            </tr>
+
+                            <tr>
+                                <td><b><label for="mothername">Mother's Name</label></b></td>
+                                <td><input type="text" name="mothername" id="mothername"></td>
+                            </tr>
+                            
+                            <tr>
+                                <td><b><label for="bloodgroup">Blood Group</label></b></td>
+                                <td><select name="bloodgroup" id="bloodgroup">
+                                    <option value="a+">A+</option>
+                                    <option value="a-">A-</option>
+                                    <option value="b+">B+</option>
+                                    <option value="b-">B-</option>
+                                    <option value="ab+">AB+</option>
+                                    <option value="ab-">AB-</option>
+                                    <option value="o+">O+</option>
+                                    <option value="o-">O-</option>
+                                </select></td>
+                            </tr>
+                            <tr>
+                                <td><b ><label for="religion">Religion</label></b></td>
+                                <td><select name="religion" id="religion">
+                                    <option value="islam">Islam</option>
+                                    <option value="hindu">Hindu</option>
+                                    <option value="christian">Christian</option>
+                                    <option value="buddhist">Buddhist</option>
+                                    <option value="others">Others</option>
+                                </select></td>
+                            </tr>
+                        </table>
+                    </fieldset>
+                </td>
+
+
+                <td>
+                
+                <fieldset>
+                    <legend><b>Contact Information:</b></legend>
+                    
+                    <table >
+
+                        <tr>
+                            <td><b>Email</b></td>
+                            <td>:<input type="email" name="email" id="email"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Phone/Mobile</b></td>
+                            <td>:<input type="tel" name="phone" id="phone"></td>
+                        </tr>
+
+                        <tr>
+                            <td><label for="website"></label><b>Website</b></td>
+                            <td>:<input type="url" name="website" id="website"></td>
+
+                        </tr>
+
+
+                        <tr>
+                            <td><b><label for="address">Address</label></b></td>
+                           
+                                <td>
+                <table>
+                  <tr>
+                    <td colspan="2"><b>Present Address</b></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <label for="country">Country</label><br>
+                      <select id="country" name="country">
+                        <option>Bangladesh</option>
+                        <option>India</option>
+                        <option>USA</option>
+                      </select>
+                    </td>
+                    <td>
+                      <label for="city">City</label><br>
+                      <select id="city" name="city">
+                        <option>Dhaka</option>
+                        <option>Chittagong</option>
+                        <option>Sylhet</option>
+                      </select>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td colspan="2">
+                      <label for="address">Road/Street/City</label><br>
+                      <textarea id="address" name="address" rows="3" cols="25"></textarea>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td colspan="2">
+                      <label for="postcode">Post Code</label><br>
+                      <input type="text" id="postcode" name="postcode">
+                    </td>
+                  </tr>
+                </table>
+              </td>
+                            
+                            
+                        </tr>
+                    </table>
+                    
+                </fieldset> 
+                            
+
+              </td>
+
+              <td >
+                
+                <fieldset>
+                    <legend><b>Account Information:</b></legend>
+                    
+                    <table>
+
+                        <tr>
+                            <td><b>Username</b></td>
+                            <td>:<input type="text" name="username" id="username"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Password</b></td>
+                            <td>:<input type="password" name="password" id="password"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Confirm Password</b></td>
+                            <td>:<input type="password" name="confirmpassword" id="confirmpassword"></td>
+                        </tr>
+
+                    </table>
+
+                    <button type="register">Register</button>
+                    
+                </fieldset>
+             </td>
+            </tr>
+            <br>
+            
+        </table>
+
+
+    </form>
+    
+</body>
+</html>
